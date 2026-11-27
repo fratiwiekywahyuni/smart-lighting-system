@@ -1,0 +1,5 @@
+streamlit
+pandas
+scikit-learn
+paho-mqtt>=2.0
+streamlit-autorefresh
